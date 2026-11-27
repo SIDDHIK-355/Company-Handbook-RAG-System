@@ -1,0 +1,179 @@
+[
+  {
+    "question": "How long should a candidate expect to wait between each step of the Niteo hiring process?",
+    "reference": "A candidate should expect to wait up to 5 business days between each step of Niteo's hiring process.",
+    "sources": [
+      "niteo_hiring.md"
+    ]
+  },
+  {
+    "question": "How is profit split at Niteo?",
+    "reference": "Niteo distributes profit at the end of each quarter. 1% is reserved for donations to good causes. The rest is split three ways, 33% each: the past (dividends to founders and co-owners), the present (profit share for Niteans based on points for how long they have worked there), and the future (stays in the bank account for investing in the following quarter).",
+    "sources": [
+      "niteo_profit-sharing.md"
+    ]
+  },
+  {
+    "question": "What kinds of side work are not OK under Basecamp's moonlighting rules?",
+    "reference": "It is not OK to work full time or part time for another business in the same industry, to go on a regular speaking circuit that needs multiple days of travel several times a year, to consult for businesses in the industry where there may be a conflict of interest, to aggressively market your availability for side work, or to take on anything outside of work that pulls attention from work.",
+    "sources": [
+      "basecamp_moonlighting.md"
+    ]
+  },
+  {
+    "question": "How often does everyone at Basecamp meet in person, and how long is each meet-up?",
+    "reference": "Everyone gathers in person twice a year, in a different city each time. Meet-ups are one week long: most people arrive on Sunday, meet Monday through Thursday, and travel home on Friday.",
+    "sources": [
+      "basecamp_our-rituals.md"
+    ]
+  },
+  {
+    "question": "What are the guiding principles of GitLab's Talent Acquisition team?",
+    "reference": "GitLab's Talent Acquisition team has three guiding principles: Experience, Inclusivity, and Predictability.",
+    "sources": [
+      "gitlab_hiring.md"
+    ]
+  },
+  {
+    "question": "What is the monthly spending limit for a PostHog team member, and when are receipts required?",
+    "reference": "Each PostHog team member has a single user limit of $5,000 per month in Brex. All expenses over $75 or £75 must have itemized receipts attached and the memo updated within 14 days of the charge.",
+    "sources": [
+      "posthog_spending-money.md"
+    ]
+  },
+  {
+    "question": "How many weeks of paid parental leave does Sourcegraph offer?",
+    "reference": "Sourcegraph pays eligible teammates 100% of their salary for up to 16 weeks per birth, and up to 16 weeks for adoption or placement events per 12 months. The leave must be used within 12 months of the birth, adoption or placement.",
+    "sources": [
+      "sourcegraph_parental-leave.md"
+    ]
+  },
+  {
+    "question": "Who is responsible for cancelling travel bookings at Sourcegraph when a trip is cancelled?",
+    "reference": "The teammate who made the bookings is responsible for cancelling them. Managers, Finance, People Ops and Navan do not cancel bookings, and any booking that is not cancelled is the monetary responsibility of the teammate.",
+    "sources": [
+      "sourcegraph_travel.md"
+    ]
+  },
+  {
+    "question": "What are GitLab's six core values?",
+    "reference": "GitLab's six core values are Collaboration, Results for Customers, Efficiency, Diversity, Inclusion & Belonging, Iteration, and Transparency. Together they spell CREDIT, the credit team members give each other by assuming good intent.",
+    "sources": [
+      "gitlab_values.md"
+    ]
+  },
+  {
+    "question": "Compare how often Basecamp and PostHog bring everyone together in person.",
+    "reference": "Basecamp gathers everyone in person twice a year for week-long meet-ups in a different city each time. PostHog brings everyone together once a year for a week-long all-hands offsite, and its small teams also have their own offsite once a year.",
+    "sources": [
+      "basecamp_our-rituals.md",
+      "posthog_offsites.md"
+    ]
+  },
+  {
+    "question": "What tool does Niteo use to manage hiring, and what is it used for?",
+    "reference": "Niteo uses Recruitee, an all-in-one recruiting SaaS. It is used to source and evaluate candidates, track applicants and keep all information in one place so the team can make informed hiring decisions.",
+    "sources": [
+      "niteo_hiring.md"
+    ]
+  },
+  {
+    "question": "When is profit paid out at Niteo?",
+    "reference": "Profit is paid out if cash reserves are high enough to cover nine months of expenses. The required reserves are defined as nine months of the last six months' average expenses.",
+    "sources": [
+      "niteo_profit-sharing.md"
+    ]
+  },
+  {
+    "question": "How much of the medical insurance premium does Basecamp pay in the United States?",
+    "reference": "In the United States, medical insurance is provided through Blue Cross Blue Shield PPO. The employer pays 75% of the premium and the employee pays the other 25%.",
+    "sources": [
+      "basecamp_benefits-and-perks.md"
+    ]
+  },
+  {
+    "question": "How long are work cycles at Basecamp, and what happens between cycles?",
+    "reference": "Work is done in 6-week cycles. Between each cycle there are two weeks of cooldown, when product teams deal with bugs, everyone writes up what they have worked on, and teams decide what to tackle next.",
+    "sources": [
+      "basecamp_how-we-work.md"
+    ]
+  },
+  {
+    "question": "What is Everyone on Support at Basecamp?",
+    "reference": "Everyone on Support (EOS) means everyone is encouraged to do periodic customer support shifts. Talking directly to customers helps people realize what is wrong and what is right with the products. The Support team helps with writing clear and correct answers through Help Scout, the support response tool.",
+    "sources": [
+      "basecamp_our-rituals.md"
+    ]
+  },
+  {
+    "question": "What is TeamOps at GitLab?",
+    "reference": "TeamOps is an organizational operating model that helps teams maximize productivity, flexibility and autonomy by managing information more efficiently. It was developed, practiced and refined by GitLab, and is made up of four principles, each with six tenets.",
+    "sources": [
+      "gitlab_teamops.md"
+    ]
+  },
+  {
+    "question": "What does GitLab's country-specific approach to benefits take into account?",
+    "reference": "GitLab's country-specific approach to benefits considers statutory requirements and local regulations, entity status and headcount considerations, market practice and standards, and cultural and regional needs.",
+    "sources": [
+      "gitlab_total-rewards_benefits.md"
+    ]
+  },
+  {
+    "question": "What three things make up culture at GitLab?",
+    "reference": "Culture at GitLab is composed of three things: GitLab Values; camaraderie (mutual trust and friendship), which is created and maintained by informal communication; and work style (how we work), which is defined in the communication guide and handbook usage guide.",
+    "sources": [
+      "gitlab_company_culture.md"
+    ]
+  },
+  {
+    "question": "What are the compensation levels at PostHog?",
+    "reference": "PostHog's levels are Junior, Intermediate, Senior, Staff, Director and Principal (the same level as Director). A level reflects impact within PostHog, not importance, and it is not a title.",
+    "sources": [
+      "posthog_compensation.md"
+    ]
+  },
+  {
+    "question": "When was PostHog founded, and by whom?",
+    "reference": "PostHog was founded by James and Tim on January 23, 2020.",
+    "sources": [
+      "posthog_story.md"
+    ]
+  },
+  {
+    "question": "How much does PostHog budget per person for its yearly all-hands offsite, and how long does it last?",
+    "reference": "PostHog budgets up to $3,000 per person in total for the yearly offsite. It lasts a week: people usually fly in on Sunday and fly home on Friday.",
+    "sources": [
+      "posthog_offsites.md"
+    ]
+  },
+  {
+    "question": "What happens in the recruiter screen at Sourcegraph, and how long is it?",
+    "reference": "The recruiter screen is a 30-minute interview with the recruiter assigned to the role. Its goal is to learn about the candidate's background and interest in Sourcegraph. The recruiter also explains Sourcegraph, the role, compensation and benefits, and the interview process, and answers questions.",
+    "sources": [
+      "sourcegraph_types_of_interviews.md"
+    ]
+  },
+  {
+    "question": "Does Sourcegraph reimburse COVID-19 testing for travel?",
+    "reference": "Yes. Sourcegraph reimburses COVID-19 testing when traveling for work events. The typical reimbursed test is approximately $25 per person per trip.",
+    "sources": [
+      "sourcegraph_travel.md"
+    ]
+  },
+  {
+    "question": "How much paid and unpaid medical leave does Sourcegraph offer?",
+    "reference": "Sourcegraph gives eligible teammates up to 4 weeks of paid medical leave. After the 4 weeks of paid leave, teammates are eligible for eight weeks of unpaid leave. Eligibility requires needing more than one week of leave, with a medical professional advising the leave and a note submitted to the People Team.",
+    "sources": [
+      "sourcegraph_leave-of-absence.md"
+    ]
+  },
+  {
+    "question": "Compare the hiring process at Niteo and Sourcegraph.",
+    "reference": "Niteo's hiring goes through sourcing, an application form, a questionnaire, a phone screen, an interview and an offer, after which the candidate starts a trial period. Sourcegraph's process is a series of structured interviews: a recruiter screen, a hiring manager screen, a resume deep dive, team interviews such as a cross-functional collaboration interview and a peer interview, a values interview, and then reference checks and an offer.",
+    "sources": [
+      "niteo_hiring.md",
+      "sourcegraph_types_of_interviews.md"
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+# Secrets: never upload API keys
+.env
+
+# Python environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Vector database: rebuilt with `python create_database.py`
+Chroma-DB/
+
+# Personal practice folders (not part of the project)
+retrievers/
+vecter store/
